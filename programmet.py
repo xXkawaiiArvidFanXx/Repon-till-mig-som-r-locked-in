@@ -1,2 +1,3 @@
 for i in range(1):
-    print("hello world")
+    print("Hello world!")
+    print("HEJ VÄRLD'n")
